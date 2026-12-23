@@ -15,9 +15,11 @@ Little Day is a SwiftUI wellbeing companion with a calm home screen and an in-ap
 
 Open `LocaleBloomApp.xcodeproj` in Xcode, choose the `LocaleBloomApp` scheme and an iPhone simulator, then run. The target’s Xcode project configuration is the source of truth for its bundle identifier and build settings.
 
-## Localization notes
+## AI-assisted localization
 
-Keep localization keys aligned across all supported `.strings` files. Before changing user-facing text, review `translation.md` and update all three locales together. Follow `AGENTS.md` for the project’s editing and verification conventions.
+Little Day includes a workflow for using an Xcode agent to localize the app from English into French. The English catalog is the source file (`LocaleBloomApp/Resources/en.lproj/Localizable.strings`); French translations belong in `LocaleBloomApp/Resources/fr.lproj/Localizable.strings`. Ask the agent to translate values while keeping localization keys unchanged, then review the result in the app.
+
+`translation.md` records the current copy across English, Spanish, and French. Keep key sets aligned in all three catalogs and preserve intentional line breaks. Follow `AGENTS.md` for the project’s localization and editing conventions.
 
 ## Possible next steps
 
